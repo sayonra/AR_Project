@@ -1,31 +1,29 @@
-# Basic Face Filter
+🎭 FaceVerse AR – Unity Face Filter App
 
-A Unity AR face filter app for iOS, built with AR Foundation 6.3 and ARKit. Detects the user's face via the front camera and overlays themed prop filters (cat, devil, goblin, classy gentleman) that the user can switch between with on-screen buttons.
+An interactive AR face filter application for iOS built with Unity and AR Foundation.
+The app uses the iPhone TrueDepth front camera to detect the user’s face in real time and overlay animated themed accessories and masks.
 
-## Built with
+Users can instantly switch between multiple face styles using an in-app filter selector UI.
 
-- Unity 6 (6000.3.16f1)
-- AR Foundation 6.3.4 + Apple ARKit XR Plugin 6.3.4
-- Universal Render Pipeline
-- TextMesh Pro
-
-## Project structure
-
-- `Assets/Scenes/Basic_Face_Filter.unity` — main AR scene
-- `Assets/_BasicFaceFilter/Prefabs/` — face prefab + 8 prop prefabs (cat ears, horns, moustache, etc.)
-- `Assets/_BasicFaceFilter/Scripts/FaceTrackingChooser.cs` — custom AR configuration chooser that forces `ARFaceTrackingConfiguration` (front camera) instead of the default world-tracking fallback
-- `Assets/_BasicFaceFilter/Scripts/FilterSwitcher.cs` — runtime swap of prop combinations when the user taps a filter button
-
-## Requirements to run
-
-- macOS with Xcode 26+
-- iPhone X or newer (A12+ chip / TrueDepth camera), iOS 15+
-- Apple Developer account for code signing
-
-## Build steps
-
-1. Open the project in Unity 6.
-2. Switch platform to iOS in Build Profiles.
-3. Confirm scene `Basic_Face_Filter` is the only enabled scene.
-4. Build to a folder.
-5. Open the generated `.xcodeproj` in Xcode, sign with your team, run on a physical iPhone.
+✨ Features
+Real-time face tracking with ARKit
+Front camera AR face detection
+Multiple themed filters
+One-tap filter switching UI
+Lightweight and optimized for iPhone devices
+Smooth prop attachment to facial landmarks
+🎨 Available Filters
+😺 Cat Filter
+Cat ears
+Nose overlay
+Whiskers
+😈 Devil Filter
+Red horns
+Dark face accents
+👹 Goblin Filter
+Fantasy goblin ears
+Green skin accessories
+🎩 Gentleman Filter
+Moustache
+Glasses
+Gentleman hat
